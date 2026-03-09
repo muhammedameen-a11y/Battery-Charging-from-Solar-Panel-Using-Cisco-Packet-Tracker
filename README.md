@@ -1,0 +1,2 @@
+# Battery-Charging-from-Solar-Panel-Using-Cisco-Packet-Tracker
+Energy-Optimized Autonomous Driving simulation developed using MATLAB Simulink. The project models an intelligent vehicle control system that optimizes acceleration, braking, and speed to reduce energy consumption while maintaining safe and smooth driving behavior. The simulation demonstrates improved vehicle efficiency through smart control .
